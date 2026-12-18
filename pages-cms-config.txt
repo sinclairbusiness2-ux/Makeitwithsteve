@@ -15,6 +15,7 @@ content:
         fields:
           - { name: whatsapp, label: "WhatsApp number (with country code, no + or spaces)", type: string }
           - { name: email, label: "Email address", type: string }
+          - { name: site_url, label: "Website address (https://...)", type: string }
           - { name: location, label: "Location line (Contact page)", type: string }
           - { name: photo, label: "Your photo", type: image }
           - { name: x, label: "X link", type: string }
