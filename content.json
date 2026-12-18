@@ -1,0 +1,157 @@
+{
+ "settings": {
+  "whatsapp": "2349116088105",
+  "email": "stevesinclairinbox@gmail.com",
+  "location": "Based in Nigeria · Working with businesses everywhere.",
+  "photo": "steve.jpg",
+  "x": "https://x.com/Stevesinclair7",
+  "instagram": "",
+  "facebook": "",
+  "tiktok": "",
+  "linkedin": "",
+  "youtube": ""
+ },
+ "hero": {
+  "badge": "Web Design • Development • Growth",
+  "title_start": "Your Business Deserves a",
+  "title_accent": "Better",
+  "title_end": "Website.",
+  "intro": "I design modern, high-performing websites that help Nigerian businesses attract more customers and grow online.",
+  "image": "hero-mockup.jpg"
+ },
+ "about": {
+  "short": "I’m a web designer and digital creator, passionate about **helping Nigerian businesses** build a strong **online presence** with clean, modern and effective websites.",
+  "more": "I know the Nigerian market: customers browse on their phones, data can be costly, and trust matters. So every site I build is fast, mobile-first and easy to use."
+ },
+ "services": [
+  {
+   "icon": "🖥",
+   "title": "Business Website Design",
+   "description": "A professional website that presents your business and builds trust.",
+   "price": "",
+   "features": [
+    "Up to 5 pages",
+    "Mobile-first design",
+    "Contact form & WhatsApp button"
+   ]
+  },
+  {
+   "icon": "🛒",
+   "title": "E-commerce Website Design",
+   "description": "Sell your products online with a smooth, secure store.",
+   "price": "",
+   "features": [
+    "Product catalogue",
+    "Cart & checkout",
+    "Easy order management"
+   ]
+  },
+  {
+   "icon": "🔄",
+   "title": "Website Redesign",
+   "description": "Give your outdated site a fresh, modern look that converts.",
+   "price": "",
+   "features": [
+    "New modern layout",
+    "Faster loading",
+    "Better user experience"
+   ]
+  },
+  {
+   "icon": "🔧",
+   "title": "Website Maintenance",
+   "description": "Keep your site secure, fast and up to date.",
+   "price": "",
+   "features": [
+    "Updates & backups",
+    "Security checks",
+    "Content changes"
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "title": "Prime Estates",
+   "kind": "Real Estate Website",
+   "image": "prime-estates.jpg",
+   "tagline": "",
+   "url": ""
+  },
+  {
+   "title": "Taste Haven",
+   "kind": "Restaurant Website",
+   "image": "",
+   "tagline": "Great Food, Great Mood",
+   "url": ""
+  },
+  {
+   "title": "NextGen Business",
+   "kind": "Corporate Website",
+   "image": "nextgen-business.jpg",
+   "tagline": "",
+   "url": ""
+  },
+  {
+   "title": "PrimeNest",
+   "kind": "Property Listings Concept",
+   "image": "laptop-mockup.jpg",
+   "tagline": "",
+   "url": ""
+  },
+  {
+   "title": "DreamBuild",
+   "kind": "Construction Company Concept",
+   "image": "hero-mockup.jpg",
+   "tagline": "",
+   "url": ""
+  },
+  {
+   "title": "YourBrand",
+   "kind": "Business Landing Page",
+   "image": "business-landing.jpg",
+   "tagline": "",
+   "url": ""
+  }
+ ],
+ "posts": [
+  {
+   "title": "Why Every Nigerian Business Needs a Website",
+   "date": "Dec 10, 2026",
+   "image": "laptop-mockup.jpg"
+  },
+  {
+   "title": "How Nigerian Businesses Can Appear on Google",
+   "date": "Dec 8, 2026",
+   "image": "hero-mockup.jpg"
+  },
+  {
+   "title": "What Makes a Good Business Website?",
+   "date": "Dec 5, 2026",
+   "image": "business-landing.jpg"
+  },
+  {
+   "title": "5 Signs It’s Time to Redesign Your Website",
+   "date": "Dec 1, 2026",
+   "image": "prime-estates.jpg"
+  },
+  {
+   "title": "Why Mobile-Friendly Matters in Nigeria",
+   "date": "Nov 27, 2026",
+   "image": "nextgen-business.jpg"
+  },
+  {
+   "title": "Getting Online With a Small Budget",
+   "date": "Nov 22, 2026",
+   "image": "laptop-mockup.jpg"
+  }
+ ],
+ "start": {
+  "budgets": [
+   "Under ₦100,000",
+   "₦100,000 – ₦250,000",
+   "₦250,000 – ₦500,000",
+   "Above ₦500,000",
+   "Not sure yet"
+  ]
+ }
+}
