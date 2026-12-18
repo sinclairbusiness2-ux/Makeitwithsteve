@@ -1,124 +1,163 @@
 {
-  "settings": {
-    "whatsapp": "2349116088105",
-    "email": "stevesinclairinbox@gmail.com",
-    "location": "Based in Nigeria · Working with Nigerian Businesses.",
-    "photo": "/images/steve.jpg",
-    "x": "https://x.com/Stevesinclair7"
+ "settings": {
+  "whatsapp": "2349116088105",
+  "email": "stevesinclairinbox@gmail.com",
+  "location": "Based in Nigeria · Working with businesses everywhere.",
+  "photo": "steve.jpg",
+  "x": "https://x.com/Stevesinclair7",
+  "instagram": "",
+  "facebook": "",
+  "tiktok": "",
+  "linkedin": "",
+  "youtube": ""
+ },
+ "hero": {
+  "badge": "Web Design • Development • Growth",
+  "title_start": "Your Business Deserves a",
+  "title_accent": "Better",
+  "title_end": "Website.",
+  "intro": "I design modern, high-performing websites that help Nigerian businesses attract more customers and grow online.",
+  "image": "hero-mockup.jpg"
+ },
+ "about": {
+  "short": "I’m a web designer and digital creator, passionate about **helping Nigerian businesses** build a strong **online presence** with clean, modern and effective websites.",
+  "more": "I know the Nigerian market: customers browse on their phones, data can be costly, and trust matters. So every site I build is fast, mobile-first and easy to use."
+ },
+ "services": [
+  {
+   "icon": "🖥",
+   "title": "Business Website Design",
+   "description": "A professional website that presents your business and builds trust.",
+   "price": "",
+   "features": [
+    "Up to 5 pages",
+    "Mobile-first design",
+    "Contact form & WhatsApp button"
+   ]
   },
-  "hero": {
-    "badge": "Web Design • Development • Growth",
-    "title_start": "Your Business Deserves a",
-    "title_accent": "Better",
-    "title_end": "Website.",
-    "intro": "I design modern, high-performing websites that help Nigerian businesses attract more customers and grow online.",
-    "image": "/images/hero-mockup.jpg"
+  {
+   "icon": "🛒",
+   "title": "E-commerce Website Design",
+   "description": "Sell your products online with a smooth, secure store.",
+   "price": "",
+   "features": [
+    "Product catalogue",
+    "Cart & checkout",
+    "Easy order management"
+   ]
   },
-  "about": {
-    "short": "I’m a web designer and digital creator, passionate about **helping Nigerian businesses** build a strong **online presence** with clean, modern and effective websites.",
-    "more": "I know the Nigerian market: customers browse on their phones, data can be costly, and trust matters. So every site I build is fast, mobile-first and easy to use."
+  {
+   "icon": "🔄",
+   "title": "Website Redesign",
+   "description": "Give your outdated site a fresh, modern look that converts.",
+   "price": "",
+   "features": [
+    "New modern layout",
+    "Faster loading",
+    "Better user experience"
+   ]
   },
-  "services": [
-    {
-      "icon": "🖥",
-      "title": "Business Website Design",
-      "description": "A professional website that presents your business and builds trust.",
-      "features": [
-        "Up to 5 pages",
-        "Mobile-first design",
-        "Contact form & WhatsApp button"
-      ]
-    },
-    {
-      "icon": "🛒",
-      "title": "E-commerce Website Design",
-      "description": "Sell your products online with a smooth, secure store.",
-      "features": [
-        "Product catalogue",
-        "Cart & checkout",
-        "Easy order management"
-      ]
-    },
-    {
-      "icon": "🔄",
-      "title": "Website Redesign",
-      "description": "Give your outdated site a fresh, modern look that converts.",
-      "features": [
-        "New modern layout",
-        "Faster loading",
-        "Better user experience"
-      ]
-    },
-    {
-      "icon": "🔧",
-      "title": "Website Maintenance",
-      "description": "Keep your site secure, fast and up to date.",
-      "features": [
-        "Updates & backups",
-        "Security checks",
-        "Content changes"
-      ]
-    }
-  ],
-  "projects": [
-    {
-      "title": "Prime Estates",
-      "kind": "Real Estate Website"
-    },
-    {
-      "title": "Taste Haven",
-      "kind": "Restaurant Website",
-      "tagline": "Great Food, Great Mood"
-    },
-    {
-      "title": "NextGen Business",
-      "kind": "Corporate Website",
-      "image": "/images/nextgen-business.jpg"
-    },
-    {
-      "title": "DreamBuild",
-      "kind": "Construction Company Concept",
-      "image": "/images/laptop-mockup.jpg"
-    }
-  ],
-  "posts": [
-    {
-      "title": "Why Every Nigerian Business Needs a Website",
-      "date": "Dec 10, 2026",
-      "image": "/images/laptop-mockup.jpg"
-    },
-    {
-      "title": "How Nigerian Businesses Can Appear on Google",
-      "date": "Dec 8, 2026",
-      "image": "/images/laptop-mockup.jpg"
-    },
-    {
-      "title": "What Makes a Good Business Website?",
-      "date": "Dec 5, 2026",
-      "image": "/images/laptop-mockup.jpg"
-    },
-    {
-      "title": "5 Signs It’s Time to Redesign Your Website",
-      "date": "Dec 1, 2026",
-      "image": "/images/laptop-mockup.jpg"
-    },
-    {
-      "title": "Why Mobile-Friendly Matters in Nigeria",
-      "date": "Nov 27, 2026",
-      "image": "/images/business-landing.jpg"
-    },
-    {
-      "title": "Getting Online With a Small Budget",
-      "date": "Nov 22, 2026",
-      "image": "/images/hero-mockup.jpg"
-    }
-  ],
-  "start": {
-    "budgets": [
-      "Under ₦150,000",
-      "₦150,000 – ₦300,000",
-      "₦300,000 – ₦500,000",
-      "Not sure yet"
-    ]
+  {
+   "icon": "🔧",
+   "title": "Website Maintenance",
+   "description": "Keep your site secure, fast and up to date.",
+   "price": "",
+   "features": [
+    "Updates & backups",
+    "Security checks",
+    "Content changes"
+   ]
   }
+ ],
+ "projects": [
+  {
+   "title": "Prime Estates",
+   "kind": "Real Estate Website",
+   "image": "prime-estates.jpg",
+   "tagline": "",
+   "url": ""
+  },
+  {
+   "title": "Taste Haven",
+   "kind": "Restaurant Website",
+   "image": "",
+   "tagline": "Great Food, Great Mood",
+   "url": ""
+  },
+  {
+   "title": "NextGen Business",
+   "kind": "Corporate Website",
+   "image": "nextgen-business.jpg",
+   "tagline": "",
+   "url": ""
+  },
+  {
+   "title": "PrimeNest",
+   "kind": "Property Listings Concept",
+   "image": "laptop-mockup.jpg",
+   "tagline": "",
+   "url": ""
+  },
+  {
+   "title": "DreamBuild",
+   "kind": "Construction Company Concept",
+   "image": "hero-mockup.jpg",
+   "tagline": "",
+   "url": ""
+  },
+  {
+   "title": "YourBrand",
+   "kind": "Business Landing Page",
+   "image": "business-landing.jpg",
+   "tagline": "",
+   "url": ""
+  }
+ ],
+ "posts": [
+  {
+   "title": "Why Every Nigerian Business Needs a Website",
+   "date": "Dec 10, 2026",
+   "image": "laptop-mockup.jpg",
+   "body": "Before people buy, they search. They look you up on Google, check your Instagram, and ask friends. If they can't find a clear, professional page that shows what you do, many will simply move on to a business they can find.\n\n## What a website does for you\n\n- **Builds trust.** A proper website shows that your business is real and serious.\n- **Works all day.** It tells customers what you offer, even at night and on weekends.\n- **Makes contact easy.** One tap on a WhatsApp or call button, and the customer reaches you.\n- **Belongs to you.** Social media pages can change their rules. Your website is yours.\n\n## Do I still need social media?\n\nYes. Use social media to meet people, and use your website as the place that turns them into customers.\n\nIf you want a website for your business, chat with me below and I'll tell you what you need."
+  },
+  {
+   "title": "How Nigerian Businesses Can Appear on Google",
+   "date": "Dec 8, 2026",
+   "image": "hero-mockup.jpg",
+   "body": "Appearing on Google is not magic. Most of it comes from getting a few basics right.\n\n## Start with the basics\n\n- **Create a Google Business Profile.** It's free, and it helps people find you on Google Search and Maps.\n- **Have a clear website.** Say what you do and where you do it, for example \"Web designer in Yenagoa\", in plain words on your pages.\n- **Make it mobile-friendly and fast.** Most visitors use their phones.\n- **Keep your details the same everywhere.** Use the same business name, phone number and address on your website, Google profile and social pages.\n\n## Ask for reviews\n\nHappy customers can leave a review on your Google profile. Reviews help new customers trust you.\n\nResults take time, so be patient and keep your information up to date."
+  },
+  {
+   "title": "What Makes a Good Business Website?",
+   "date": "Dec 5, 2026",
+   "image": "business-landing.jpg",
+   "body": "A good website is not the one with the most animations. It's the one that helps visitors quickly do what you want them to do.\n\n## What good websites have\n\n- **A clear message.** In five seconds, visitors should know what you do and who it's for.\n- **Mobile-first design.** It must look good and be easy to use on a phone.\n- **Fast loading.** Heavy pages lose visitors, especially on slow networks.\n- **Easy contact.** A visible WhatsApp or call button on every page.\n- **Real photos.** Your own work and products build more trust than stock images.\n- **Social proof.** Reviews and examples of your work.\n\n## Keep it simple\n\nA few clear pages beat a crowded site. Each page should have one job."
+  },
+  {
+   "title": "5 Signs It’s Time to Redesign Your Website",
+   "date": "Dec 1, 2026",
+   "image": "prime-estates.jpg",
+   "body": "Websites get old. Here are five signs that yours needs a fresh start.\n\n## The signs\n\n- **It looks outdated.** If it looks like it was made years ago, visitors may doubt your business.\n- **It's hard to use on a phone.** Tiny text and pages you have to zoom into drive people away.\n- **It loads slowly.** If people wait, they leave.\n- **Contacting you is hard.** No clear WhatsApp or call button means lost customers.\n- **It doesn't bring enquiries.** If nobody messages you from the site, something needs to change.\n\nIf two or more of these sound familiar, a redesign is probably worth it."
+  },
+  {
+   "title": "Why Mobile-Friendly Matters in Nigeria",
+   "date": "Nov 27, 2026",
+   "image": "nextgen-business.jpg",
+   "body": "Many people in Nigeria browse mainly on their phones, so your website has to work well on a small screen.\n\n## What mobile-friendly means\n\n- **Readable text** without zooming.\n- **Big buttons** that are easy to tap.\n- **Light pages** that load quickly, because data costs money and networks can be slow.\n- **One-tap contact** through WhatsApp or a phone call.\n\n## Test your own site\n\nOpen your website on your phone. Can you find your contact details in a few seconds? If not, your customers are struggling too.\n\nA mobile-friendly site also helps on Google, since Google favours pages that work well on phones."
+  },
+  {
+   "title": "Getting Online With a Small Budget",
+   "date": "Nov 22, 2026",
+   "image": "laptop-mockup.jpg",
+   "body": "You don't need a huge budget to start. You need a clear plan.\n\n## Start small\n\n- **Get your essentials.** A domain name with your business name, and a simple website with 3 to 5 pages.\n- **Add a WhatsApp button.** This is the cheapest way to turn visitors into customers.\n- **Use your real photos.** They're free and they work.\n- **Grow later.** Add a shop, blog or more pages when your business is ready.\n\n## Avoid paying for things you don't need\n\nA simple, fast website often does the job better than a complicated one. Tell your designer your goal first, then choose only what supports it.\n\nNot sure what you need? Chat with me and I'll help you plan it."
+  }
+ ],
+ "start": {
+  "budgets": [
+   "Under ₦100,000",
+   "₦100,000 – ₦250,000",
+   "₦250,000 – ₦500,000",
+   "Above ₦500,000",
+   "Not sure yet"
+  ]
+ }
 }

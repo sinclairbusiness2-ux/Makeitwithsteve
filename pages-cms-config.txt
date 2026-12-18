@@ -67,6 +67,7 @@ content:
           - { name: title, label: "Title", type: string }
           - { name: date, label: "Date (e.g. Dec 10, 2026)", type: string }
           - { name: image, label: "Picture", type: image }
+          - { name: body, label: "Full article (blank line = new paragraph, ## = heading, - = list, **bold**)", type: text }
       - name: start
         label: "Start a Project Form"
         type: object
