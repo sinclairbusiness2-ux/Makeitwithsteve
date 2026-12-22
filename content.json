@@ -63,9 +63,10 @@
   ],
   "projects": [
     {
-      "title": "Prime Estates",
+      "title": "Primenest-demo",
       "kind": "Real Estate Website",
-      "image": "/images/prime-estates.jpg"
+      "image": "/images/prime-estates.jpg",
+      "url": "https://makeitwithsteve-primenestdemo.netlify.app/about/"
     },
     {
       "title": "NextGen Business",
